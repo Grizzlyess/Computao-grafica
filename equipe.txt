@@ -1,0 +1,8 @@
+Equipe:
+Francisco Agliandro
+Cleiton
+Marcos Levy
+Maria Clara Batista
+Vinicius Alves
+
+OBS: professor, não conseguimos rodar a parte do capacitor na curva de Bézier.
